@@ -1,0 +1,18 @@
+{
+  "name": "readtime-cli",
+  "version": "0.1.0",
+  "description": "Estimate reading time for Markdown files at a configurable words-per-minute rate.",
+  "type": "module",
+  "bin": {
+    "readtime": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "author": "Wyatt Harper",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  }
+}
